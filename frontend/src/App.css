@@ -1,0 +1,380 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #f5f3ec;
+  color: #24352d;
+  min-height: 100vh;
+  padding: 35px 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+#root > div {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+/* Main Heading */
+
+h1 {
+  grid-column: 1 / -1;
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;
+  color: #173d2b;
+  text-align: center;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+/* Theme Toggle Button */
+
+.theme-toggle {
+  grid-column: 1 / -1;
+  justify-self: end;
+  background: #d6a84b;
+  color: white;
+}
+
+.theme-toggle:hover {
+  background: #b98a2e;
+}
+
+/* Dashboard Cards */
+
+.container {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+  margin-bottom: 10px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid #e8e5da;
+  box-shadow: 0 8px 25px rgba(31, 54, 41, 0.06);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(31, 54, 41, 0.12);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #7c887f;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.card h2 {
+  font-size: 30px;
+  color: #174b32;
+  font-weight: 700;
+}
+
+/* Forms */
+
+.expense-form {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #e8e5da;
+  box-shadow: 0 8px 25px rgba(31, 54, 41, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.expense-form h2,
+.expense-list h2 {
+  font-family: 'Playfair Display', serif;
+  color: #173d2b;
+  font-size: 25px;
+  margin-bottom: 8px;
+}
+
+.form-error {
+  color: #96352e;
+  background: #fff1ef;
+  border: 1px solid #e8b8b2;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  text-align: left;
+}
+
+/* Inputs */
+
+input,
+select {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dedfd5;
+  border-radius: 10px;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  background: #fafaf7;
+  color: #24352d;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #28764b;
+  box-shadow: 0 0 0 3px rgba(40, 118, 75, 0.10);
+  background: #ffffff;
+}
+
+/* Buttons */
+
+button {
+  border: none;
+  padding: 13px 18px;
+  border-radius: 9px;
+  background: #1d5738;
+  color: white;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #123e28;
+  transform: translateY(-2px);
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* History Sections */
+
+.expense-list {
+  grid-column: 1 / -1;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  border: 1px solid #e8e5da;
+  box-shadow: 0 8px 25px rgba(31, 54, 41, 0.06);
+  overflow-x: auto;
+}
+
+.expense-list h2 {
+  margin-bottom: 22px;
+}
+
+/* History Filters */
+
+.expense-list > input,
+.expense-list > select {
+  width: 220px;
+  margin-right: 12px;
+  margin-bottom: 20px;
+}
+
+/* Tables */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+}
+
+thead {
+  background: #edf2eb;
+}
+
+th {
+  padding: 16px;
+  text-align: left;
+  color: #315d43;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+td {
+  padding: 16px;
+  border-bottom: 1px solid #eeeeea;
+  font-size: 14px;
+  color: #4c5b51;
+}
+
+tbody tr {
+  transition: 0.2s;
+}
+
+tbody tr:hover {
+  background: #f8faf6;
+}
+
+/* Table Action Buttons */
+
+td button {
+  padding: 8px 13px;
+  margin-right: 7px;
+  font-size: 12px;
+}
+
+td button:first-child {
+  background: #d6a84b;
+  color: #ffffff;
+}
+
+td button:first-child:hover {
+  background: #b98a2e;
+}
+
+td button:last-child {
+  background: #b94b43;
+  color: white;
+}
+
+td button:last-child:hover {
+  background: #96352e;
+}
+
+/* Clear Filter Button */
+
+.expense-list > button {
+  background: #d6a84b;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.expense-list > button:hover {
+  background: #b98a2e;
+}
+
+/* DARK MODE */
+
+body.dark-mode {
+  background: #151d19;
+  color: #e5eee8;
+}
+
+body.dark-mode h1 {
+  color: #a8d5b8;
+}
+
+body.dark-mode .card,
+body.dark-mode .expense-form,
+body.dark-mode .expense-list {
+  background: #222e27;
+  border-color: #35463b;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .card h3 {
+  color: #aabbb0;
+}
+
+body.dark-mode .card h2 {
+  color: #a8d5b8;
+}
+
+body.dark-mode .expense-form h2,
+body.dark-mode .expense-list h2 {
+  color: #a8d5b8;
+}
+
+body.dark-mode input,
+body.dark-mode select {
+  background: #17221b;
+  color: #e5eee8;
+  border-color: #435548;
+}
+
+body.dark-mode input:focus,
+body.dark-mode select:focus {
+  background: #26352b;
+  border-color: #75b58b;
+}
+
+body.dark-mode input::placeholder {
+  color: #9aaa9f;
+}
+
+body.dark-mode thead {
+  background: #304337;
+}
+
+body.dark-mode th {
+  color: #b8dfc4;
+}
+
+body.dark-mode td {
+  color: #d1ded5;
+  border-bottom-color: #35463b;
+}
+
+body.dark-mode tbody tr:hover {
+  background: #2c3b31;
+}
+
+body.dark-mode .form-error {
+  background: #462b29;
+  color: #ffb5ad;
+  border-color: #79433e;
+}
+
+body.dark-mode .expense-list p {
+  color: #d1ded5;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  #root > div {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .container {
+    grid-template-columns: 1fr;
+  }
+
+  .expense-form,
+  .expense-list {
+    grid-column: 1;
+    padding: 22px;
+  }
+
+  .expense-list > input,
+  .expense-list > select {
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .card h2 {
+    font-size: 25px;
+  }
+}

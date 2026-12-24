@@ -1,0 +1,26 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+
+# Build files
+dist/
+build/
+target/
+
+# IDE files
+.idea/
+.vscode/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+Expence backend/expense-tracker-backend/src/main/resources/application.properties
